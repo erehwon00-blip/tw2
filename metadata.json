@@ -1,0 +1,6 @@
+{
+  "name": "월 단위 전략회의자료 제작 자동화 도구",
+  "description": "24개 사업장 전략회의 자료를 수작업 취합 없이 자동 취합 및 연동하고, 보고용 통합 다중시트 엑셀을 단일 추출해 주는 업무 자동화 대시보드 포털",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
